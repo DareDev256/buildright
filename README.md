@@ -115,6 +115,18 @@ npx expo start --tunnel    # Use tunnel mode if on different networks
 npx expo start --clear     # Clear Metro cache if needed
 ```
 
+### Testing
+
+```bash
+npm test                   # Run all tests (Jest + jest-expo)
+npx jest --verbose         # Run with detailed output
+```
+
+Test suites cover:
+- **Content helpers** — module/lesson lookup, cross-module navigation, bidirectional traversal
+- **Progress store** — lesson completion, quiz scoring, module progress calculation, idempotency
+- **Content integrity** — validates all 7 modules against type contracts (IDs, ordering, quiz bounds)
+
 ## Content Structure
 
 Each module contains lessons with structured content:
