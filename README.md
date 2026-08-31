@@ -4,15 +4,9 @@ A mobile learning app that teaches you how to build a home in Georgia — from p
 
 Built with React Native, Expo, and a Duolingo-inspired design system featuring 3D buttons, vibrant colors, and interactive quizzes.
 
-## Screenshots
-
-| Home | Game Path | Learn | Tools |
-|------|-----------|-------|-------|
-| Vibrant dashboard with hero card, 3D stat cards, and module roadmap | Zigzag Duolingo-style lesson nodes with pulsing glow | Module cards with progress bars and colored accents | Interactive calculators and checklists |
-
 ## Features
 
-- **7 Learning Modules** — Planning, Design, Budgeting, Blueprints, Permits, Construction, and Completion
+- **7 Learning Modules** — Foundation Knowledge, Land Acquisition, Funding Your Build, Planning & Design, Permits & Approvals, The Build Process, and Completion & Beyond
 - **Interactive Quizzes** — Shake animation on wrong answers, pulse on correct, celebration overlay on completion
 - **Duolingo-Style Game Path** — Zigzag node layout with 3D raised buttons, pulsing current node, star decorations
 - **Georgia-Specific Content** — Local building codes, permit requirements, cost estimates, and regulations
@@ -146,15 +140,18 @@ interface Lesson {
 
 ### Modules
 
+Source of truth is `src/content/module1.ts` through `module7.ts`. Verify with
+`grep -h 'totalLessons' src/content/module*.ts`.
+
 | # | Module | Lessons | Topics |
 |---|--------|---------|--------|
-| 1 | Planning Your Build | 5 | Land selection, zoning, budgeting basics |
-| 2 | Design & Layout | 4 | Floor plans, architectural styles, GA codes |
-| 3 | Budgeting & Financing | 6 | Construction loans, cost breakdowns, GA programs |
-| 4 | Blueprints & Engineering | 4 | Reading plans, structural engineering, MEP |
-| 5 | Permits & Inspections | 5 | GA permit process, inspection schedule |
-| 6 | The Build Process | 5 | Foundation to finish, contractor management |
-| 7 | Completion & Beyond | 4 | Final walkthrough, warranty, maintenance |
+| 1 | Foundation Knowledge | 8 | Types of construction, key players, terminology, realistic expectations |
+| 2 | Land Acquisition | 6 | Finding land, zoning, due diligence, Georgia land laws |
+| 3 | Funding Your Build | 7 | Construction loans, owner-builder financing, budgeting, lenders |
+| 4 | Planning & Design | 6 | Working with architects, reading plans, site planning, cost estimation |
+| 5 | Permits & Approvals | 5 | Georgia permit process, inspections, code requirements |
+| 6 | The Build Process | 12 | Phase by phase: site prep to finishes, managing subs |
+| 7 | Completion & Beyond | 5 | Final inspections, CO, punch lists, warranties |
 
 ## Animation System
 
