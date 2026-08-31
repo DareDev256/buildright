@@ -141,7 +141,7 @@ interface Lesson {
 ### Modules
 
 Source of truth is `src/content/module1.ts` through `module7.ts`. Verify with
-`grep -h 'totalLessons' src/content/module*.ts`.
+`grep -H totalLessons src/content/module*.ts`, which prints the file with each count.
 
 | # | Module | Lessons | Topics |
 |---|--------|---------|--------|
