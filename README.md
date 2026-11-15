@@ -1,6 +1,25 @@
-# BuildRight
+# BuildRight: how to build a house in Georgia, step by step
 
-A mobile learning app that teaches you how to build a home in Georgia — from planning to final inspection. Think Duolingo, but for home construction.
+A mobile course app for people planning to build their own home in Georgia: 7 modules and 49 lessons from planning to final inspection, with quizzes and tools for budget, permits and timeline. Think Duolingo, but for home construction.
+
+![Three screens of the app at phone width: the home dashboard, the module list, and the Georgia building tools](docs/screenshots/2026-11-15_home-learn-tools-390.png)
+
+The screens are the app's web build (`npx expo export --platform web`) at phone width; the app itself runs on iOS and Android through Expo.
+
+## Quick start
+
+```bash
+git clone https://github.com/DareDev256/buildright.git
+cd buildright
+npm install
+npx expo start      # scan the QR code with Expo Go on your phone
+npm run web         # or open it in a browser
+npm test            # Jest + jest-expo
+```
+
+License: MIT, see [LICENSE](LICENSE).
+
+## About
 
 Built with React Native, Expo, and a Duolingo-inspired design system featuring 3D buttons, vibrant colors, and interactive quizzes.
 
